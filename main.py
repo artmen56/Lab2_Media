@@ -3,7 +3,7 @@ def getting_file_name() -> None:
     print("Вы выбрали:", filename)
 
 def main() -> None:
-    main()
+    getting_file_name()
 
 if __name__ == '__main__':
     main()
